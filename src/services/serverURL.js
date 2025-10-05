@@ -1,0 +1,1 @@
+export const serverURL = 'https://click-cart-backend-1.onrender.com'
